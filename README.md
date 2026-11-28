@@ -38,7 +38,7 @@ start, or whether the fix is safe to try at home.
 
 ## Live web app
 
-Live link coming soon (Vercel deploy is a publish step).
+Live web app: https://fixmate-chi.vercel.app
 
 ## Design
 
